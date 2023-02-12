@@ -4,7 +4,7 @@ This is the central repository for all the important information, documents, and
 ### Table of Contents
 - [Overview]()
 - [Project Progress]()
-- [Documentation]()
+- [Documentation](https://github.com/acikkaynak/afetharita-roadmap/wiki/Documentation)
 - [Contacts]()
 
 ### Overview
@@ -12,9 +12,6 @@ Here, you'll find a brief introduction to our project and its goals. We'll also 
 
 ### Project Progress
 Here, you'll find regular updates on the progress of our project, including milestones, completed tasks, and any other relevant information.
-
-### Documentation
-Here, you'll find all the important documents related to our project, such as technical specifications, design documents, and user guides.
 
 ### Meeting Notes
 Here, you can find all the important notes and takeaways from previous meetings. This section is a great resource to catch up on any missed information and stay up-to-date with the team's progress. Each meeting should have its own page, with a descriptive title and date, to keep the information organized and easy to find.
