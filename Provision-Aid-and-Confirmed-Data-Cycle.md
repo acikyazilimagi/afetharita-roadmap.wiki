@@ -1,0 +1,1 @@
+[#8](https://github.com/acikkaynak/afetharita-roadmap/issues/8)
