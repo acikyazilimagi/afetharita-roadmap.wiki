@@ -1,4 +1,4 @@
-## Welcome to Afet Harita Wiki
+## Welcome to Afet Harita Main Page
 This is the central repository for all the important information, documents, and updates related to our project. Our goal is to make it easy for everyone to access the information they need, and to keep everyone informed of the latest developments.
 
 ### Table of Contents
