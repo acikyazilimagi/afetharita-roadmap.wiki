@@ -42,16 +42,6 @@ TBD
 
 TBD
 
-### Feature Areas
-
-TBD
-
-### Feature Information
-
-Here, you can find the list of our current features and products, with distinct labels for filtering.
-
----> [Feature Information Page](./Feature-Information)
-
 ### Contacts
 
 **Afet Harita Product Management Leads:** [Caner Akin](https://github.com/canerakin111), [Eray Gundogmus](https://github.com/eraygundogmus)
