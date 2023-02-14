@@ -10,8 +10,6 @@ This is the central repository for all the important information, documents, and
 - [Calendar & Team Availability](https://calendar.google.com/calendar/embed?src=afetharitacalendar%40gmail.com&ctz=America%2FToronto)
 - [Release Phases](#release-phases)
 - [Roadmap Stages](#roadmap-stages)
-- [Feature Areas](#feature-areas)
-- [Feature Information](./Feature-Information)
 - [Contacts](#contacts)
 - [Disclaimer](#disclaimer)
 
