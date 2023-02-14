@@ -19,23 +19,28 @@ To connect disaster-stricken communities with essential resources through Afet H
 
 ### Project Progress
 Here, you'll find regular updates on the progress of our project, including milestones, completed tasks, and any other relevant information.
+
 ---> [Project Progress Page](https://github.com/acikkaynak/afetharita-roadmap/wiki/Project-Progress)
 
 ### Documentation
-Here, you will find all the necessary information and resources to understand and work with our project. ---> [Documentation Page](https://github.com/acikkaynak/afetharita-roadmap/wiki/Documentation)
+Here, you will find all the necessary information and resources to understand and work with our project. 
+
+---> [Documentation Page](https://github.com/acikkaynak/afetharita-roadmap/wiki/Documentation)
 
 ### Meeting Notes
-Here, you can find all the important notes and takeaways from previous meetings. ---> [Meeting Notes Page](https://github.com/acikkaynak/afetharita-roadmap/wiki/Meeting-Notes)
+Here, you can find all the important notes and takeaways from previous meetings. 
 
-## Release phases
+---> [Meeting Notes Page](https://github.com/acikkaynak/afetharita-roadmap/wiki/Meeting-Notes)
 
-TBD
-
-## Roadmap stages
+### Release phases
 
 TBD
 
-## Feature Areas
+### Roadmap stages
+
+TBD
+
+### Feature Areas
 
 
 The following is a list of our current product areas:
