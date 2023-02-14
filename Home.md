@@ -46,16 +46,13 @@ TBD
 
 ### Feature Areas
 
-
-The following is a list of our current product areas:
-
 TBD
 
 ### Feature Information
 
-The following is a list of our current features and products, with distinct labels for filtering:
+Here, you can find the list of our current features and products, with distinct labels for filtering.
 
-TBD
+--->[Feature Information Page](./Feature-Information)
 
 ### Contacts
 
