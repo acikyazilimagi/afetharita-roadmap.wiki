@@ -20,9 +20,10 @@ To connect disaster-stricken communities with essential resources through Afet H
 ### Project Progress
 Here, you'll find regular updates on the progress of our project, including milestones, completed tasks, and any other relevant information.
 
-
 ### Documentation
 Here, you will find all the necessary information and resources to understand and work with our project. ---> [Documentation Page](https://github.com/acikkaynak/afetharita-roadmap/wiki/Documentation)
+
+### Meeting Notes
 
 ### Current State
 
