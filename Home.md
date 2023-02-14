@@ -2,7 +2,7 @@
 This is the central repository for all the important information, documents, and updates related to our project. Our goal is to make it easy for everyone to access the information they need, and to keep everyone informed of the latest developments.
 
 ### Table of Contents
-- [Product Vision]()
+- [Product Vision](#product-vision)
 - [Product Mision]()
 - [Project Progress](https://github.com/acikkaynak/afetharita-roadmap/wiki/Project-Progress)
 - [Documentation](https://github.com/acikkaynak/afetharita-roadmap/wiki/Documentation)
