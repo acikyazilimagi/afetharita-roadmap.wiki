@@ -3,17 +3,17 @@ This is the central repository for all the important information, documents, and
 
 ### Table of Contents
 - [Product Vision](#product-vision)
-- [Product Mision]()
+- [Product Mision](#project-progress)
 - [Project Progress](https://github.com/acikkaynak/afetharita-roadmap/wiki/Project-Progress)
 - [Documentation](https://github.com/acikkaynak/afetharita-roadmap/wiki/Documentation)
 - [Meeting Notes](https://github.com/acikkaynak/afetharita-roadmap/wiki/Meeting-Notes)
 - [Calendar & Team Availability](https://calendar.google.com/calendar/embed?src=afetharitacalendar%40gmail.com&ctz=America%2FToronto)
-- [Release Phases]()
-- [Roadmap Stages]()
-- [Feature Areas]()
-- [Feature Information]()
-- [Contacts]()
-- [Disclaimer]()
+- [Release Phases](#release-phases)
+- [Roadmap Stages](#roadmap-stages)
+- [Feature Areas](#feature-areas)
+- [Feature Information](#feature-information)
+- [Contacts](#contacts)
+- [Disclaimer](#disclaimer)
 
 ### Product Vision
 To empower communities to effectively respond to natural disasters and save lives through the Afet Harita Mapping Application, becoming the go-to solution for disaster response. Together, we strive for a more resilient and prepared world.
