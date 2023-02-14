@@ -8,6 +8,10 @@ This is the central repository for all the important information, documents, and
 - [Documentation](https://github.com/acikkaynak/afetharita-roadmap/wiki/Documentation)
 - [Meeting Notes](https://github.com/acikkaynak/afetharita-roadmap/wiki/Meeting-Notes)
 - [Calendar & Team Availability](https://calendar.google.com/calendar/embed?src=afetharitacalendar%40gmail.com&ctz=America%2FToronto)
+- [Release Phases]()
+- [Roadmap Stages]()
+- [Feature Areas]()
+- [Feature Information]()
 - [Contacts]()
 - [Release Phase]()
 
@@ -32,11 +36,11 @@ Here, you can find all the important notes and takeaways from previous meetings.
 
 ---> [Meeting Notes Page](https://github.com/acikkaynak/afetharita-roadmap/wiki/Meeting-Notes)
 
-### Release phases
+### Release Phases
 
 TBD
 
-### Roadmap stages
+### Roadmap Stages
 
 TBD
 
@@ -47,7 +51,7 @@ The following is a list of our current product areas:
 
 TBD
 
-## Feature
+## Feature Information
 
 The following is a list of our current features and products, with distinct labels for filtering:
 
@@ -63,7 +67,5 @@ If you have any questions or feedback, please don't hesitate to reach out.
 
 ## Disclaimer 
 
-Any statement in this repository that is not purely historical is considered a forward-looking statement. Forward-looking statements included in this repository are based on information available to Afet Harita as of the date they are made, and Afet Harita assumes no obligation to update any forward-looking statements. The forward-looking product roadmap does not represent a commitment, guarantee, obligation or promise to deliver any product or feature, or to deliver any product and feature by any particular date, and is intended to outline the general development plans. Customers should not rely on this roadmap to make any purchasing decision.
-
-
+Any statement in this repository that is not purely historical is considered a forward-looking statement. Forward-looking statements included in this repository are based on information available to Afet Harita as of the date they are made, and Afet Harita assumes no obligation to update any forward-looking statements. The forward-looking product roadmap does not represent a commitment, guarantee, obligation or promise to deliver any product or feature, or to deliver any product and feature by any particular date, and is intended to outline the general development plans.
 
