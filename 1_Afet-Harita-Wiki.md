@@ -5,7 +5,7 @@ This is the central repository for all the important information, documents, and
 - [Vision]()
 - [Mision]()
 - [Project Progress]()
-- [Documentation](https://github.com/acikkaynak/afetharita-roadmap/wiki/Documentation)
+- [Documentation](https://github.com/acikkaynak/afetharita-roadmap/wiki/2_Documentation)
 - [Calendar & Team Availability](https://calendar.google.com/calendar/embed?src=afetharitacalendar%40gmail.com&ctz=America%2FToronto)
 - [Contacts]()
 - [Release Phase]()
