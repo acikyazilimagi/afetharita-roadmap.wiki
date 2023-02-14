@@ -62,6 +62,17 @@ The following is a list of our current features and products, with distinct labe
 
 TBD
 
+### Contacts:
+
+**Afet Harita Product Management Leads:** [Caner Akin](https://github.com/canerakin111), [Eray Gundogmus](https://github.com/eraygundogmus)
+
+**Afet Harita Product Leads**: [Altan Kurt](https://github.com/altankurt), [Oguz Erol](https://github.com/oguzergul), [Hande Karatas](https://github.com/handekaratas96), [Derya Tavozar](https://github.com/nazdezar), [Merve Basak](https://github.com/mervebasak), [Gizem Caliskan](https://github.com/gizemcl), [Sena Pala](https://github.com/senapalaa), [Sercan Erhan](https://github.com/sercanerhan), [Muhammed Sedef](https://github.com/muhammedsedef)
+
+If you have any questions or feedback, please don't hesitate to reach out.
+
 ## Disclaimer 
 
 Any statement in this repository that is not purely historical is considered a forward-looking statement. Forward-looking statements included in this repository are based on information available to Afet Harita as of the date they are made, and Afet Harita assumes no obligation to update any forward-looking statements. The forward-looking product roadmap does not represent a commitment, guarantee, obligation or promise to deliver any product or feature, or to deliver any product and feature by any particular date, and is intended to outline the general development plans. Customers should not rely on this roadmap to make any purchasing decision.
+
+
+
