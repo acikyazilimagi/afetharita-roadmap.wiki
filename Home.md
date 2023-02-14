@@ -11,7 +11,7 @@ This is the central repository for all the important information, documents, and
 - [Release Phases](#release-phases)
 - [Roadmap Stages](#roadmap-stages)
 - [Feature Areas](#feature-areas)
-- [Feature Information](./Afet-Harita-Feature-Information)
+- [Feature Information](./Feature-Information)
 - [Contacts](#contacts)
 - [Disclaimer](#disclaimer)
 
