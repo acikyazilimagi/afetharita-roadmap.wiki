@@ -6,6 +6,7 @@ This is the central repository for all the important information, documents, and
 - [Mision]()
 - [Project Progress]()
 - [Documentation](https://github.com/acikkaynak/afetharita-roadmap/wiki/2_Documentation)
+- [Meeting Notes](https://github.com/acikkaynak/afetharita-roadmap/wiki/Meeting-Notes)
 - [Calendar & Team Availability](https://calendar.google.com/calendar/embed?src=afetharitacalendar%40gmail.com&ctz=America%2FToronto)
 - [Contacts]()
 - [Release Phase]()
@@ -18,11 +19,6 @@ To connect disaster-stricken communities with essential resources through Afet H
 
 ### Project Progress
 Here, you'll find regular updates on the progress of our project, including milestones, completed tasks, and any other relevant information.
-
-### Meeting Notes
-Here, you can find all the important notes and takeaways from previous meetings. This section is a great resource to catch up on any missed information and stay up-to-date with the team's progress. Each meeting should have its own page, with a descriptive title and date, to keep the information organized and easy to find.
-
-
 
 
 ### Current State
