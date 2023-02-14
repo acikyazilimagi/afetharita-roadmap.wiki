@@ -1,0 +1,1 @@
+1. (20230211)[https://github.com/acikkaynak/afetharita-roadmap/blob/main/Notes/Meetings/20230211-MeetingNote.md]
