@@ -13,7 +13,7 @@ This is the central repository for all the important information, documents, and
 - [Feature Areas]()
 - [Feature Information]()
 - [Contacts]()
-- [Release Phase]()
+- [Disclaimer]()
 
 ### Product Vision
 To empower communities to effectively respond to natural disasters and save lives through the Afet Harita Mapping Application, becoming the go-to solution for disaster response. Together, we strive for a more resilient and prepared world.
@@ -51,13 +51,13 @@ The following is a list of our current product areas:
 
 TBD
 
-## Feature Information
+### Feature Information
 
 The following is a list of our current features and products, with distinct labels for filtering:
 
 TBD
 
-### Contacts:
+### Contacts
 
 **Afet Harita Product Management Leads:** [Caner Akin](https://github.com/canerakin111), [Eray Gundogmus](https://github.com/eraygundogmus)
 
