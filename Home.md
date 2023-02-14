@@ -52,7 +52,7 @@ TBD
 
 Here, you can find the list of our current features and products, with distinct labels for filtering.
 
---->[Feature Information Page](./Feature-Information)
+---> [Feature Information Page](./Feature-Information)
 
 ### Contacts
 
