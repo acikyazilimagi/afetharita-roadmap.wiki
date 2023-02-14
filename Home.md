@@ -21,6 +21,9 @@ To connect disaster-stricken communities with essential resources through Afet H
 Here, you'll find regular updates on the progress of our project, including milestones, completed tasks, and any other relevant information.
 
 
+### [Documentation](https://github.com/acikkaynak/afetharita-roadmap/wiki/Documentation)
+Here, you will find all the necessary information and resources to understand and work with our project.
+
 ### Current State
 
 Afet Harita is currently live and being improved over time. The development team is constantly working to add new features and improve existing ones to better meet the needs of disaster victims.
