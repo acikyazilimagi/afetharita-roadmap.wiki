@@ -14,7 +14,7 @@ This is the central repository for all the important information, documents, and
 - [Disclaimer](#disclaimer)
 
 ### Product Vision
-To empower communities to effectively respond to natural disasters and save lives through the Afet Harita Mapping Application, becoming the go-to solution for disaster response. Together, we strive for a more resilient and prepared world.
+To empower communities to effectively respond to natural disasters and save lives through Afet Harita, becoming the go-to solution for disaster response. Together, we strive for a more resilient and prepared world.
 
 ### Product Mission
 To connect disaster-stricken communities with essential resources through Afet Harita, empowering individuals and organizations to make a positive impact in times of crisis
