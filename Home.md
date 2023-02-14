@@ -4,7 +4,7 @@ This is the central repository for all the important information, documents, and
 ### Table of Contents
 - [Product Vision]()
 - [Product Mision]()
-- [Project Progress]()
+- [Project Progress](https://github.com/acikkaynak/afetharita-roadmap/wiki/Project-Progress)
 - [Documentation](https://github.com/acikkaynak/afetharita-roadmap/wiki/Documentation)
 - [Meeting Notes](https://github.com/acikkaynak/afetharita-roadmap/wiki/Meeting-Notes)
 - [Calendar & Team Availability](https://calendar.google.com/calendar/embed?src=afetharitacalendar%40gmail.com&ctz=America%2FToronto)
@@ -19,22 +19,13 @@ To connect disaster-stricken communities with essential resources through Afet H
 
 ### Project Progress
 Here, you'll find regular updates on the progress of our project, including milestones, completed tasks, and any other relevant information.
+---> [Project Progress Page](https://github.com/acikkaynak/afetharita-roadmap/wiki/Project-Progress)
 
 ### Documentation
 Here, you will find all the necessary information and resources to understand and work with our project. ---> [Documentation Page](https://github.com/acikkaynak/afetharita-roadmap/wiki/Documentation)
 
 ### Meeting Notes
 Here, you can find all the important notes and takeaways from previous meetings. ---> [Meeting Notes Page](https://github.com/acikkaynak/afetharita-roadmap/wiki/Meeting-Notes)
-
-### Current State
-
-
-
-### Contributing to the Project
-
-The Afet Harita open-source community welcomes contributions from anyone who is interested in helping. To get involved, you can join the community via their Discord channel. The team uses GitHub Projects to manage their work and communicate in the Discord server.
-
-We hope this guide to the roadmap for Afet Harita is helpful in understanding the purpose and goals of the app. Thank you for your support and we look forward to your contributions!
 
 ## Release phases
 
