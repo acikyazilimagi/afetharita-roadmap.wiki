@@ -24,17 +24,11 @@ Here, you'll find regular updates on the progress of our project, including mile
 Here, you will find all the necessary information and resources to understand and work with our project. ---> [Documentation Page](https://github.com/acikkaynak/afetharita-roadmap/wiki/Documentation)
 
 ### Meeting Notes
+Here, you can find all the important notes and takeaways from previous meetings. ---> [Meeting Notes Page](https://github.com/acikkaynak/afetharita-roadmap/wiki/Meeting-Notes)
 
 ### Current State
 
-Afet Harita is currently live and being improved over time. The development team is constantly working to add new features and improve existing ones to better meet the needs of disaster victims.
-Future Plans and Goals
 
-The development team has plans for further improving Afet Harita, including:
-
-* Adding new features to better meet the needs of disaster victims.
-* Improving the usability and accessibility of the app.
-* Increasing the reach of the app to more communities affected by disasters.
 
 ### Contributing to the Project
 
